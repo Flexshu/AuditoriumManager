@@ -1,0 +1,75 @@
+:root{
+    --body-background: #121212;
+    --table-background: #1e1e1e;
+    --button-background: #b91c1c;
+    --table-hover: #363636;
+    --text: #e5e5e5;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: var(--body-background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3vh;
+    padding-top: 3vh;
+    font-size: 3vh;
+    h1{
+        color: var(--text);
+        font-size: 2em;
+        font-family: "Kurale", sans-serif;
+        text-align: center;
+    }
+    .buttons{
+        width: min(90%, 700px);
+        display: flex;
+        gap: 15px;
+        button, select{
+            appearance: none;
+            flex-grow: 1;
+            background-color: var(--button-background);
+            color: var(--text);
+            border: solid 1px var(--text);
+            border-radius: 10px;
+            padding: 10px 0;
+            font-family: "Kurale", sans-serif;
+            font-size: 0.75em;
+            text-align: center;
+            cursor: pointer;
+            transition: color 0.3s ease, background-color 0.3s ease;
+            user-select: none;
+            -webkit-user-select: none;
+            &:hover{
+                background-color: var(--text);
+                color: var(--button-background);
+            }
+            &:focus{
+                outline: none;
+            }
+        }
+    }
+    table{
+        width: min(95%, 1250px);
+        background-color: var(--table-background);
+        border-collapse: collapse;
+        color: var(--text);
+        font-family: "Kurale", sans-serif;
+        font-size: 0.7em;
+        th, td{
+            border: solid 1px var(--text);
+            padding: 5px 0;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            &:hover{
+                background-color: var(--table-hover);
+            }
+        }
+    }
+    #chartContainer{
+        width: min(95%, 1250px);
+        height: 50vh;
+    }
+}

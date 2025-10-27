@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW7.1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Auditorium Manager</h1>
+    <div class="buttons">
+        <button onclick="add()">Add</button>
+        <button onclick="edit()">Edit</button>
+        <button onclick="remove()">Remove</button>
+    </div>
+    <div class="buttons">
+        <button onclick="sort()">Sort by:</button>
+        <select name="sort" id="sort">
+            <option value="number">Number</option>
+            <option value="places">Places</option>
+            <option value="name">Name</option>
+        </select>
+        <button onclick="filter()">Filter by:</button>
+        <select name="filter" id="filter">
+            <option value="default">Default</option>
+            <option value="faculty">Faculty</option>
+            <option value="group">Group</option>
+        </select>
+    </div>
+    <table id="table">
+        <thead>
+            <tr>
+                <th>Number</th>
+                <th>Faculty</th>
+                <th>Name</th>
+                <th>Places</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+    <div id="chartContainer">
+        <canvas id="chart"></canvas>
+    </div>
+</body>
+</html>
